@@ -1,6 +1,6 @@
-Times:	11:20-22:30
-Location:	Basingstoke Down E End Sidings
-	No COVID Issues 
-Times:	01:30-05:10
+No COVID issues in report_1.txt
+
+COVID issues in report_2.txt
 Location:	Letchworth Garden City
-	COVID Issues 
+
+The average permitted time is: 7:25
