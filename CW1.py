@@ -1,11 +1,43 @@
+from datetime import datetime
 import custom_module
 
+permittedTimes = []
+#Opens up the report output file and allows it to be read and written to
+#Creates a variable called reportOutput
+#Loops through both report text files and reads through them calling the active one a variable called 'file'
+#Calls in the custom module python file and passes in variables through parameters
 with open("report_output.txt", "w", encoding="utf-8") as reportOutput:
     for filename in ("report_1.txt", "report_2.txt"):
         with open(filename, "r", encoding="utf-8") as file:
-            custom_module.search(file, reportOutput)
+            # custom_module.search(file, reportOutput)
+            permittedTimes.extend(custom_module.search(file, reportOutput))
 
-#1.	What is the average permitted time length of maintenance? (Times:)
+time1, time2 = permittedTimes
+
+start1, end1 = time1.split("-")
+start2, end2 = time2.split("-")
+
+print(start1, end1)
+print(start2, end2)
+
+print(start1)
+# print(time1)
+# print(time2)
+
+# print(custom_module.permittedTime)
+# time = custom_module.permittedTime
+# # timeRange = time.split("Times:", 1)[1].strip()
+# print(time)
+
+# 1.	What is the average permitted time length of maintenance? (Times:)
 # 2.	Were there COVID issues, and what was the Location?
 # 3.	What was the Possession Information of the report with the Ref: P2021/3322141?
 # 4.	What were the Planned Works of the report with the Ref: P2021/3532144?
+# c)	draw the stations on a graph using their longitude and latitude. 
+# Mark the station with Covid issue with red colour text. Put the drawing function in module.py to later call in the main .py file.
+
+# need to find an average between the 2]
+# add comments
+# find possesssion information and planned works
+
+
