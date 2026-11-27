@@ -1,7 +1,5 @@
 def permittedTime(line, reportOutput):
     if "Times" in line:
-        reportOutput.write(line)
-        # line.split("Times:", 1)[1].strip()
         return line.split("Times:", 1)[1].strip()
     return None
 

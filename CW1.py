@@ -17,10 +17,35 @@ time1, time2 = permittedTimes
 start1, end1 = time1.split("-")
 start2, end2 = time2.split("-")
 
-print(start1, end1)
-print(start2, end2)
+# parsed = datetime.strptime(start1, "%H:%M")
+# start1_time = parsed.hour * 60 + parsed.minute
 
-print(start1)
+start1 = datetime.strptime(start1, "%H:%M").hour * 60 + datetime.strptime(start1, "%H:%M").minute
+end1 = datetime.strptime(end1, "%H:%M").hour * 60 + datetime.strptime(end1, "%H:%M").minute
+start2 = datetime.strptime(start2, "%H:%M").hour * 60 + datetime.strptime(start2, "%H:%M").minute
+end2 = datetime.strptime(end2, "%H:%M").hour * 60 + datetime.strptime(end2, "%H:%M").minute
+
+timeDifference1 = end1 - start1
+timeDifference2 = end2 - start2
+
+totalTime = timeDifference1 + timeDifference2
+averageInMinutes = totalTime//2
+
+averageTimeHours = averageInMinutes//60
+averageTimeRemaining = averageInMinutes % 60
+
+
+averageTime = str(averageTimeHours) +':'+ str(averageTimeRemaining)
+
+with open("report_output.txt", "a", encoding="utf-8") as reportOutput:
+    reportOutput.write('The average permitted time is: ' + averageTime)
+
+print(averageTime)
+
+# print(start1, end1)
+# print(start2, end2)
+
+# print(start1)
 # print(time1)
 # print(time2)
 
