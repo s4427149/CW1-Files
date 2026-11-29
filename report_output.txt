@@ -1,4 +1,18 @@
+Planned Works
+	Known tight gauge rectification
+	Known track geometry faults
+
 No COVID issues in report_1.txt
+Possession Information
+WON:	17
+Item:	103
+Ref:	P2021/3322141
+Shift:	Wednesday
+Times:	01:30-05:10
+Location:	Letchworth Garden City
+Latitude:	51.98027
+Longitude:	-0.22926
+
 
 COVID issues in report_2.txt
 Location:	Letchworth Garden City
