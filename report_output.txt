@@ -16,5 +16,3 @@ Longitude:	-0.22926
 
 COVID issues in report_2.txt
 Location:	Letchworth Garden City
-
-The average permitted time is: 7:25

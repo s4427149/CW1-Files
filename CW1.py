@@ -2,6 +2,9 @@ from datetime import datetime
 import custom_module
 
 permittedTimes = []
+longitudes = []
+latitudes = []
+covidLocations = []
 #Opens up the report output file and allows it to be read and written to
 #Creates a variable called reportOutput
 #Loops through both report text files and reads through them calling the active one a variable called 'file'
@@ -9,7 +12,18 @@ permittedTimes = []
 with open("report_output.txt", "w", encoding="utf-8") as reportOutput:
     for filename in ("report_1.txt", "report_2.txt"):
         with open(filename, "r", encoding="utf-8") as file:
-            permittedTimes.extend(custom_module.search(file, reportOutput, filename))
+            times, longitude, latitude, hasCOVIDIssues = custom_module.search(
+                file, reportOutput, filename)
+            permittedTimes.extend(times)
+
+            if longitude is not None and latitude is not None:
+                longitudes.append(longitude)
+                latitudes.append(latitude)
+                if hasCOVIDIssues:
+                    covidLocations.append((longitude, latitude))
+
+# plot once after reading both reports, rather than reopening the graph per line.
+custom_module.plot(longitudes, latitudes, covidLocations)
 
 time1, time2 = permittedTimes
 
@@ -39,12 +53,12 @@ print(averageTime)
 
 # 1.	What is the average permitted time length of maintenance? (Times:) COMPLETED
 # 2.	Were there COVID issues, and what was the Location? COMPLETED
-# 3.	What was the Possession Information of the report with the Ref: P2021/3322141?
-# 4.	What were the Planned Works of the report with the Ref: P2021/3532144?
+# 3.	What was the Possession Information of the report with the Ref: P2021/3322141? COMPLETED
+# 4.	What were the Planned Works of the report with the Ref: P2021/3532144? COMPLETED
 # c)	draw the stations on a graph using their longitude and latitude. 
-# Mark the station with Covid issue with red colour text. Put the drawing function in module.py to later call in the main .py file.
-
+# Mark the station with Covid issue with red colour text. Put the drawing 
+# function in module.py to later call in the main .py file.
 # add comments
-# find possesssion information and planned works
+
 
 
