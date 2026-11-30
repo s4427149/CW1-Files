@@ -1,8 +1,14 @@
-Planned Works
-	Known tight gauge rectification
-	Known track geometry faults
+3.2.b.1:
+The average permitted time is: 7 hours and 25 minutes
 
+3.2.b.2:
 No COVID issues in report_1.txt
+
+3.2.b.2:
+COVID issues in report_2.txt
+Letchworth Garden City
+
+3.2.b.3:
 Possession Information
 WON:	17
 Item:	103
@@ -13,6 +19,8 @@ Location:	Letchworth Garden City
 Latitude:	51.98027
 Longitude:	-0.22926
 
+3.2.b.4:
+Planned Works
+	Known tight gauge rectification
+	Known track geometry faults
 
-COVID issues in report_2.txt
-Location:	Letchworth Garden City
